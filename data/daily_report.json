@@ -1,10 +1,10 @@
 {
-  "date": "2026-11-27",
-  "generated_at": "2026-11-27T22:29:36Z",
-  "posts_today": 1,
+  "date": "2026-11-28",
+  "generated_at": "2026-11-28T21:32:01Z",
+  "posts_today": 3,
   "latest_post": {
-    "time": "2026-11-27T10:23",
-    "content_preview": "We support Iraqi Prime Minister Ali al-Zaidi's efforts to assert state authority throughout Iraq, st"
+    "time": "2026-11-28T19:03",
+    "content_preview": "Shannon Bream is having a show on what she calls Artificial Intelligence (AI) — She says, \"Artificia"
   },
   "signals_detected": [],
   "models_triggered": 0,
@@ -23,9 +23,9 @@
     "close": 7297.49
   },
   "summary": {
-    "en": "Trump Code Daily Report -- 2026-11-27\nPosts today: 1 | Models triggered: 0\nSignals: None\nConsensus: 0 LONG vs 0 SHORT\nHistorical hit rate: 68.8% (11/16)\nLatest post: We support Iraqi Prime Minister Ali al-Zaidi's efforts to assert state authority throughout Iraq, st",
-    "zh": "川普密碼每日報告 -- 2026-11-27\n今日推文: 1 篇 | 觸發模型: 0 組\n偵測信號: 無\n共識方向: 0 組看多 vs 0 組看空\n歷史命中率: 68.8% (11/16)\n最新推文: We support Iraqi Prime Minister Ali al-Zaidi's efforts to assert state authority throughout Iraq, st",
-    "ja": "トランプ・コード日次レポート -- 2026-11-27\n本日の投稿: 1件 | トリガーモデル: 0組\n検出シグナル: なし\nコンセンサス: 0組ロング vs 0組ショート\n過去の的中率: 68.8% (11/16)\n最新投稿: We support Iraqi Prime Minister Ali al-Zaidi's efforts to assert state authority throughout Iraq, st"
+    "en": "Trump Code Daily Report -- 2026-11-28\nPosts today: 3 | Models triggered: 0\nSignals: None\nConsensus: 0 LONG vs 0 SHORT\nHistorical hit rate: 68.8% (11/16)\nLatest post: Shannon Bream is having a show on what she calls Artificial Intelligence (AI) — She says, \"Artificia",
+    "zh": "川普密碼每日報告 -- 2026-11-28\n今日推文: 3 篇 | 觸發模型: 0 組\n偵測信號: 無\n共識方向: 0 組看多 vs 0 組看空\n歷史命中率: 68.8% (11/16)\n最新推文: Shannon Bream is having a show on what she calls Artificial Intelligence (AI) — She says, \"Artificia",
+    "ja": "トランプ・コード日次レポート -- 2026-11-28\n本日の投稿: 3件 | トリガーモデル: 0組\n検出シグナル: なし\nコンセンサス: 0組ロング vs 0組ショート\n過去の的中率: 68.8% (11/16)\n最新投稿: Shannon Bream is having a show on what she calls Artificial Intelligence (AI) — She says, \"Artificia"
   },
   "triggered_rules_sample": []
 }

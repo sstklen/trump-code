@@ -1,12 +1,14 @@
 {
-  "date": "2026-11-29",
-  "generated_at": "2026-11-29T21:34:14Z",
-  "posts_today": 1,
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T04:26:19Z",
+  "posts_today": 5,
   "latest_post": {
-    "time": "2026-11-29T17:25",
-    "content_preview": "The Great Mike Love, a good friend of mine, is dead at 85. Mike was a spectacular person, had a uniq"
+    "time": "2026-11-30T15:15",
+    "content_preview": "A 'Silent War' Grips Iran as Its Economy Strains Under U.S. Blockade: https://www.wsj.com/world/midd"
   },
-  "signals_detected": [],
+  "signals_detected": [
+    "IRAN"
+  ],
   "models_triggered": 0,
   "direction_summary": {
     "LONG": 0,
@@ -19,13 +21,13 @@
     "rate": 68.8
   },
   "sp500_latest": {
-    "date": "2026-11-27",
-    "close": 7297.49
+    "date": "2026-11-30",
+    "close": 7344.73
   },
   "summary": {
-    "en": "Trump Code Daily Report -- 2026-11-29\nPosts today: 1 | Models triggered: 0\nSignals: None\nConsensus: 0 LONG vs 0 SHORT\nHistorical hit rate: 68.8% (11/16)\nLatest post: The Great Mike Love, a good friend of mine, is dead at 85. Mike was a spectacular person, had a uniq",
-    "zh": "川普密碼每日報告 -- 2026-11-29\n今日推文: 1 篇 | 觸發模型: 0 組\n偵測信號: 無\n共識方向: 0 組看多 vs 0 組看空\n歷史命中率: 68.8% (11/16)\n最新推文: The Great Mike Love, a good friend of mine, is dead at 85. Mike was a spectacular person, had a uniq",
-    "ja": "トランプ・コード日次レポート -- 2026-11-29\n本日の投稿: 1件 | トリガーモデル: 0組\n検出シグナル: なし\nコンセンサス: 0組ロング vs 0組ショート\n過去の的中率: 68.8% (11/16)\n最新投稿: The Great Mike Love, a good friend of mine, is dead at 85. Mike was a spectacular person, had a uniq"
+    "en": "Trump Code Daily Report -- 2026-12-01\nPosts today: 5 | Models triggered: 0\nSignals: IRAN\nConsensus: 0 LONG vs 0 SHORT\nHistorical hit rate: 68.8% (11/16)\nLatest post: A 'Silent War' Grips Iran as Its Economy Strains Under U.S. Blockade: https://www.wsj.com/world/midd",
+    "zh": "川普密碼每日報告 -- 2026-12-01\n今日推文: 5 篇 | 觸發模型: 0 組\n偵測信號: 伊朗\n共識方向: 0 組看多 vs 0 組看空\n歷史命中率: 68.8% (11/16)\n最新推文: A 'Silent War' Grips Iran as Its Economy Strains Under U.S. Blockade: https://www.wsj.com/world/midd",
+    "ja": "トランプ・コード日次レポート -- 2026-12-01\n本日の投稿: 5件 | トリガーモデル: 0組\n検出シグナル: イラン\nコンセンサス: 0組ロング vs 0組ショート\n過去の的中率: 68.8% (11/16)\n最新投稿: A 'Silent War' Grips Iran as Its Economy Strains Under U.S. Blockade: https://www.wsj.com/world/midd"
   },
   "triggered_rules_sample": []
 }

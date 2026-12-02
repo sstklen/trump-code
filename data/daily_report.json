@@ -1,13 +1,14 @@
 {
-  "date": "2026-12-01",
-  "generated_at": "2026-12-01T04:26:19Z",
-  "posts_today": 5,
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T12:14:34Z",
+  "posts_today": 1,
   "latest_post": {
-    "time": "2026-11-30T15:15",
-    "content_preview": "A 'Silent War' Grips Iran as Its Economy Strains Under U.S. Blockade: https://www.wsj.com/world/midd"
+    "time": "2026-12-02T04:51",
+    "content_preview": "Because of Tariffs, more money is flowing into the U.S.A. than at any time in history. Factories, In"
   },
   "signals_detected": [
-    "IRAN"
+    "TARIFF",
+    "TARIFF_ONLY"
   ],
   "models_triggered": 0,
   "direction_summary": {
@@ -21,13 +22,13 @@
     "rate": 68.8
   },
   "sp500_latest": {
-    "date": "2026-11-30",
-    "close": 7344.73
+    "date": "2026-12-01",
+    "close": 7404.2
   },
   "summary": {
-    "en": "Trump Code Daily Report -- 2026-12-01\nPosts today: 5 | Models triggered: 0\nSignals: IRAN\nConsensus: 0 LONG vs 0 SHORT\nHistorical hit rate: 68.8% (11/16)\nLatest post: A 'Silent War' Grips Iran as Its Economy Strains Under U.S. Blockade: https://www.wsj.com/world/midd",
-    "zh": "川普密碼每日報告 -- 2026-12-01\n今日推文: 5 篇 | 觸發模型: 0 組\n偵測信號: 伊朗\n共識方向: 0 組看多 vs 0 組看空\n歷史命中率: 68.8% (11/16)\n最新推文: A 'Silent War' Grips Iran as Its Economy Strains Under U.S. Blockade: https://www.wsj.com/world/midd",
-    "ja": "トランプ・コード日次レポート -- 2026-12-01\n本日の投稿: 5件 | トリガーモデル: 0組\n検出シグナル: イラン\nコンセンサス: 0組ロング vs 0組ショート\n過去の的中率: 68.8% (11/16)\n最新投稿: A 'Silent War' Grips Iran as Its Economy Strains Under U.S. Blockade: https://www.wsj.com/world/midd"
+    "en": "Trump Code Daily Report -- 2026-12-02\nPosts today: 1 | Models triggered: 0\nSignals: TARIFF, TARIFF_ONLY\nConsensus: 0 LONG vs 0 SHORT\nHistorical hit rate: 68.8% (11/16)\nLatest post: Because of Tariffs, more money is flowing into the U.S.A. than at any time in history. Factories, In",
+    "zh": "川普密碼每日報告 -- 2026-12-02\n今日推文: 1 篇 | 觸發模型: 0 組\n偵測信號: 關稅, 只有關稅沒有Deal\n共識方向: 0 組看多 vs 0 組看空\n歷史命中率: 68.8% (11/16)\n最新推文: Because of Tariffs, more money is flowing into the U.S.A. than at any time in history. Factories, In",
+    "ja": "トランプ・コード日次レポート -- 2026-12-02\n本日の投稿: 1件 | トリガーモデル: 0組\n検出シグナル: 関税, 関税のみ（Deal無し）\nコンセンサス: 0組ロング vs 0組ショート\n過去の的中率: 68.8% (11/16)\n最新投稿: Because of Tariffs, more money is flowing into the U.S.A. than at any time in history. Factories, In"
   },
   "triggered_rules_sample": []
 }

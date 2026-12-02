@@ -1,7 +1,8 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "signals": [
-    "IRAN"
+    "TARIFF",
+    "TARIFF_ONLY"
   ],
   "opportunities": [],
   "total_scanned": 0

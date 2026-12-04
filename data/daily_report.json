@@ -1,14 +1,12 @@
 {
-  "date": "2026-12-03",
-  "generated_at": "2026-12-03T16:18:22Z",
-  "posts_today": 3,
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T21:49:15Z",
+  "posts_today": 9,
   "latest_post": {
-    "time": "2026-12-03T13:08",
-    "content_preview": "The statement made by the Fake News Washington Post that I am looking to replace Pete Hegseth is FAL"
+    "time": "2026-12-04T19:37",
+    "content_preview": "265 Billion Dollars worth of Construction! President DONALD J. TRUMP"
   },
-  "signals_detected": [
-    "IRAN"
-  ],
+  "signals_detected": [],
   "models_triggered": 0,
   "direction_summary": {
     "LONG": 0,
@@ -21,13 +19,13 @@
     "rate": 68.8
   },
   "sp500_latest": {
-    "date": "2026-12-03",
-    "close": 7391.19
+    "date": "2026-12-04",
+    "close": 7297.07
   },
   "summary": {
-    "en": "Trump Code Daily Report -- 2026-12-03\nPosts today: 3 | Models triggered: 0\nSignals: IRAN\nConsensus: 0 LONG vs 0 SHORT\nHistorical hit rate: 68.8% (11/16)\nLatest post: The statement made by the Fake News Washington Post that I am looking to replace Pete Hegseth is FAL",
-    "zh": "川普密碼每日報告 -- 2026-12-03\n今日推文: 3 篇 | 觸發模型: 0 組\n偵測信號: 伊朗\n共識方向: 0 組看多 vs 0 組看空\n歷史命中率: 68.8% (11/16)\n最新推文: The statement made by the Fake News Washington Post that I am looking to replace Pete Hegseth is FAL",
-    "ja": "トランプ・コード日次レポート -- 2026-12-03\n本日の投稿: 3件 | トリガーモデル: 0組\n検出シグナル: イラン\nコンセンサス: 0組ロング vs 0組ショート\n過去の的中率: 68.8% (11/16)\n最新投稿: The statement made by the Fake News Washington Post that I am looking to replace Pete Hegseth is FAL"
+    "en": "Trump Code Daily Report -- 2026-12-04\nPosts today: 9 | Models triggered: 0\nSignals: None\nConsensus: 0 LONG vs 0 SHORT\nHistorical hit rate: 68.8% (11/16)\nLatest post: 265 Billion Dollars worth of Construction! President DONALD J. TRUMP",
+    "zh": "川普密碼每日報告 -- 2026-12-04\n今日推文: 9 篇 | 觸發模型: 0 組\n偵測信號: 無\n共識方向: 0 組看多 vs 0 組看空\n歷史命中率: 68.8% (11/16)\n最新推文: 265 Billion Dollars worth of Construction! President DONALD J. TRUMP",
+    "ja": "トランプ・コード日次レポート -- 2026-12-04\n本日の投稿: 9件 | トリガーモデル: 0組\n検出シグナル: なし\nコンセンサス: 0組ロング vs 0組ショート\n過去の的中率: 68.8% (11/16)\n最新投稿: 265 Billion Dollars worth of Construction! President DONALD J. TRUMP"
   },
   "triggered_rules_sample": []
 }

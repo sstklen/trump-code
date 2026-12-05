@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-04",
-  "generated_at": "2026-12-04T21:49:15Z",
-  "posts_today": 9,
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T21:43:11Z",
+  "posts_today": 4,
   "latest_post": {
-    "time": "2026-12-04T19:37",
-    "content_preview": "265 Billion Dollars worth of Construction! President DONALD J. TRUMP"
+    "time": "2026-12-05T20:53",
+    "content_preview": "Just a short while ago, Nidal Malik Hasan, the vicious murderer in the tragic and infamous 2009 Fort"
   },
   "signals_detected": [],
-  "models_triggered": 0,
+  "models_triggered": 1,
   "direction_summary": {
     "LONG": 0,
-    "SHORT": 0,
-    "consensus": "NEUTRAL"
+    "SHORT": 1,
+    "consensus": "BEARISH"
   },
   "historical_hit_rate": {
     "verified": 16,
@@ -23,9 +23,21 @@
     "close": 7297.07
   },
   "summary": {
-    "en": "Trump Code Daily Report -- 2026-12-04\nPosts today: 9 | Models triggered: 0\nSignals: None\nConsensus: 0 LONG vs 0 SHORT\nHistorical hit rate: 68.8% (11/16)\nLatest post: 265 Billion Dollars worth of Construction! President DONALD J. TRUMP",
-    "zh": "川普密碼每日報告 -- 2026-12-04\n今日推文: 9 篇 | 觸發模型: 0 組\n偵測信號: 無\n共識方向: 0 組看多 vs 0 組看空\n歷史命中率: 68.8% (11/16)\n最新推文: 265 Billion Dollars worth of Construction! President DONALD J. TRUMP",
-    "ja": "トランプ・コード日次レポート -- 2026-12-04\n本日の投稿: 9件 | トリガーモデル: 0組\n検出シグナル: なし\nコンセンサス: 0組ロング vs 0組ショート\n過去の的中率: 68.8% (11/16)\n最新投稿: 265 Billion Dollars worth of Construction! President DONALD J. TRUMP"
+    "en": "Trump Code Daily Report -- 2026-12-05\nPosts today: 4 | Models triggered: 1\nSignals: None\nConsensus: 0 LONG vs 1 SHORT\nHistorical hit rate: 68.8% (11/16)\nLatest post: Just a short while ago, Nidal Malik Hasan, the vicious murderer in the tragic and infamous 2009 Fort",
+    "zh": "川普密碼每日報告 -- 2026-12-05\n今日推文: 4 篇 | 觸發模型: 1 組\n偵測信號: 無\n共識方向: 0 組看多 vs 1 組看空\n歷史命中率: 68.8% (11/16)\n最新推文: Just a short while ago, Nidal Malik Hasan, the vicious murderer in the tragic and infamous 2009 Fort",
+    "ja": "トランプ・コード日次レポート -- 2026-12-05\n本日の投稿: 4件 | トリガーモデル: 1組\n検出シグナル: なし\nコンセンサス: 0組ロング vs 1組ショート\n過去の的中率: 68.8% (11/16)\n最新投稿: Just a short while ago, Nidal Malik Hasan, the vicious murderer in the tragic and infamous 2009 Fort"
   },
-  "triggered_rules_sample": []
+  "triggered_rules_sample": [
+    {
+      "features": [
+        "kw_america_first",
+        "kw_beautiful",
+        "kw_terrible"
+      ],
+      "direction": "SHORT",
+      "hold": 3,
+      "train_wr": 100.0,
+      "test_wr": 100.0
+    }
+  ]
 }

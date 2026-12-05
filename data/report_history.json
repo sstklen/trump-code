@@ -2561,5 +2561,14 @@
     "short": 0,
     "signals": [],
     "consensus": "NEUTRAL"
+  },
+  {
+    "date": "2026-12-05",
+    "posts": 4,
+    "triggered": 1,
+    "long": 0,
+    "short": 1,
+    "signals": [],
+    "consensus": "BEARISH"
   }
 ]

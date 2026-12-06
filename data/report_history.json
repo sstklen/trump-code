@@ -2570,5 +2570,16 @@
     "short": 1,
     "signals": [],
     "consensus": "BEARISH"
+  },
+  {
+    "date": "2026-12-06",
+    "posts": 13,
+    "triggered": 4,
+    "long": 4,
+    "short": 0,
+    "signals": [
+      "IRAN"
+    ],
+    "consensus": "BULLISH"
   }
 ]

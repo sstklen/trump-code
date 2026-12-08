@@ -1,19 +1,17 @@
 {
-  "date": "2026-12-06",
-  "generated_at": "2026-12-06T21:38:06Z",
-  "posts_today": 13,
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T03:21:05Z",
+  "posts_today": 10,
   "latest_post": {
-    "time": "2026-12-06T21:27",
-    "content_preview": "Iran's Top Security Official Warns of Dire Economic Crisis:https://www.nytimes.com/2026/10/04/world/"
+    "time": "2026-12-07T18:42",
+    "content_preview": "Isn't it ironic that Congress is willing to give unlimited amounts of money, munitions, and the most"
   },
-  "signals_detected": [
-    "IRAN"
-  ],
-  "models_triggered": 4,
+  "signals_detected": [],
+  "models_triggered": 0,
   "direction_summary": {
-    "LONG": 4,
+    "LONG": 0,
     "SHORT": 0,
-    "consensus": "BULLISH"
+    "consensus": "NEUTRAL"
   },
   "historical_hit_rate": {
     "verified": 16,
@@ -21,57 +19,13 @@
     "rate": 68.8
   },
   "sp500_latest": {
-    "date": "2026-12-04",
-    "close": 7297.07
+    "date": "2026-12-07",
+    "close": 7222.54
   },
   "summary": {
-    "en": "Trump Code Daily Report -- 2026-12-06\nPosts today: 13 | Models triggered: 4\nSignals: IRAN\nConsensus: 4 LONG vs 0 SHORT\nHistorical hit rate: 68.8% (11/16)\nLatest post: Iran's Top Security Official Warns of Dire Economic Crisis:https://www.nytimes.com/2026/10/04/world/",
-    "zh": "川普密碼每日報告 -- 2026-12-06\n今日推文: 13 篇 | 觸發模型: 4 組\n偵測信號: 伊朗\n共識方向: 4 組看多 vs 0 組看空\n歷史命中率: 68.8% (11/16)\n最新推文: Iran's Top Security Official Warns of Dire Economic Crisis:https://www.nytimes.com/2026/10/04/world/",
-    "ja": "トランプ・コード日次レポート -- 2026-12-06\n本日の投稿: 13件 | トリガーモデル: 4組\n検出シグナル: イラン\nコンセンサス: 4組ロング vs 0組ショート\n過去の的中率: 68.8% (11/16)\n最新投稿: Iran's Top Security Official Warns of Dire Economic Crisis:https://www.nytimes.com/2026/10/04/world/"
+    "en": "Trump Code Daily Report -- 2026-12-08\nPosts today: 10 | Models triggered: 0\nSignals: None\nConsensus: 0 LONG vs 0 SHORT\nHistorical hit rate: 68.8% (11/16)\nLatest post: Isn't it ironic that Congress is willing to give unlimited amounts of money, munitions, and the most",
+    "zh": "川普密碼每日報告 -- 2026-12-08\n今日推文: 10 篇 | 觸發模型: 0 組\n偵測信號: 無\n共識方向: 0 組看多 vs 0 組看空\n歷史命中率: 68.8% (11/16)\n最新推文: Isn't it ironic that Congress is willing to give unlimited amounts of money, munitions, and the most",
+    "ja": "トランプ・コード日次レポート -- 2026-12-08\n本日の投稿: 10件 | トリガーモデル: 0組\n検出シグナル: なし\nコンセンサス: 0組ロング vs 0組ショート\n過去の的中率: 68.8% (11/16)\n最新投稿: Isn't it ironic that Congress is willing to give unlimited amounts of money, munitions, and the most"
   },
-  "triggered_rules_sample": [
-    {
-      "features": [
-        "kw_dow_2plus",
-        "open_interest_rate"
-      ],
-      "direction": "LONG",
-      "hold": 2,
-      "train_wr": 100.0,
-      "test_wr": 100.0
-    },
-    {
-      "features": [
-        "kw_dow_2plus",
-        "kw_interest_rate",
-        "open_interest_rate"
-      ],
-      "direction": "LONG",
-      "hold": 2,
-      "train_wr": 100.0,
-      "test_wr": 100.0
-    },
-    {
-      "features": [
-        "kw_dow_2plus",
-        "open_dow",
-        "open_interest_rate"
-      ],
-      "direction": "LONG",
-      "hold": 2,
-      "train_wr": 100.0,
-      "test_wr": 100.0
-    },
-    {
-      "features": [
-        "kw_economy",
-        "kw_interest_rate",
-        "open_dow"
-      ],
-      "direction": "LONG",
-      "hold": 2,
-      "train_wr": 100.0,
-      "test_wr": 100.0
-    }
-  ]
+  "triggered_rules_sample": []
 }

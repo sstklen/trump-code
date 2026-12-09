@@ -1,12 +1,14 @@
 {
-  "date": "2026-12-08",
-  "generated_at": "2026-12-08T03:21:05Z",
-  "posts_today": 10,
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T00:32:57Z",
+  "posts_today": 9,
   "latest_post": {
-    "time": "2026-12-07T18:42",
-    "content_preview": "Isn't it ironic that Congress is willing to give unlimited amounts of money, munitions, and the most"
+    "time": "2026-12-08T20:07",
+    "content_preview": "I am pleased to inform the loved ones of those killed by Nidal Hasan that, for numerous reasons, and"
   },
-  "signals_detected": [],
+  "signals_detected": [
+    "CHINA"
+  ],
   "models_triggered": 0,
   "direction_summary": {
     "LONG": 0,
@@ -19,13 +21,13 @@
     "rate": 68.8
   },
   "sp500_latest": {
-    "date": "2026-12-07",
-    "close": 7222.54
+    "date": "2026-12-08",
+    "close": 7257.08
   },
   "summary": {
-    "en": "Trump Code Daily Report -- 2026-12-08\nPosts today: 10 | Models triggered: 0\nSignals: None\nConsensus: 0 LONG vs 0 SHORT\nHistorical hit rate: 68.8% (11/16)\nLatest post: Isn't it ironic that Congress is willing to give unlimited amounts of money, munitions, and the most",
-    "zh": "川普密碼每日報告 -- 2026-12-08\n今日推文: 10 篇 | 觸發模型: 0 組\n偵測信號: 無\n共識方向: 0 組看多 vs 0 組看空\n歷史命中率: 68.8% (11/16)\n最新推文: Isn't it ironic that Congress is willing to give unlimited amounts of money, munitions, and the most",
-    "ja": "トランプ・コード日次レポート -- 2026-12-08\n本日の投稿: 10件 | トリガーモデル: 0組\n検出シグナル: なし\nコンセンサス: 0組ロング vs 0組ショート\n過去の的中率: 68.8% (11/16)\n最新投稿: Isn't it ironic that Congress is willing to give unlimited amounts of money, munitions, and the most"
+    "en": "Trump Code Daily Report -- 2026-12-09\nPosts today: 9 | Models triggered: 0\nSignals: CHINA\nConsensus: 0 LONG vs 0 SHORT\nHistorical hit rate: 68.8% (11/16)\nLatest post: I am pleased to inform the loved ones of those killed by Nidal Hasan that, for numerous reasons, and",
+    "zh": "川普密碼每日報告 -- 2026-12-09\n今日推文: 9 篇 | 觸發模型: 0 組\n偵測信號: 中國\n共識方向: 0 組看多 vs 0 組看空\n歷史命中率: 68.8% (11/16)\n最新推文: I am pleased to inform the loved ones of those killed by Nidal Hasan that, for numerous reasons, and",
+    "ja": "トランプ・コード日次レポート -- 2026-12-09\n本日の投稿: 9件 | トリガーモデル: 0組\n検出シグナル: 中国\nコンセンサス: 0組ロング vs 0組ショート\n過去の的中率: 68.8% (11/16)\n最新投稿: I am pleased to inform the loved ones of those killed by Nidal Hasan that, for numerous reasons, and"
   },
   "triggered_rules_sample": []
 }

@@ -2601,5 +2601,16 @@
       "CHINA"
     ],
     "consensus": "NEUTRAL"
+  },
+  {
+    "date": "2026-12-10",
+    "posts": 8,
+    "triggered": 7,
+    "long": 7,
+    "short": 0,
+    "signals": [
+      "IRAN"
+    ],
+    "consensus": "BULLISH"
   }
 ]

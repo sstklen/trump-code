@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-09",
-  "generated_at": "2026-12-09T00:32:57Z",
-  "posts_today": 9,
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T04:53:59Z",
+  "posts_today": 8,
   "latest_post": {
-    "time": "2026-12-08T20:07",
-    "content_preview": "I am pleased to inform the loved ones of those killed by Nidal Hasan that, for numerous reasons, and"
+    "time": "2026-12-09T23:58",
+    "content_preview": "We're in the process of winning the war with Iran and the Democrats are demanding that we bring home"
   },
   "signals_detected": [
-    "CHINA"
+    "IRAN"
   ],
-  "models_triggered": 0,
+  "models_triggered": 7,
   "direction_summary": {
-    "LONG": 0,
+    "LONG": 7,
     "SHORT": 0,
-    "consensus": "NEUTRAL"
+    "consensus": "BULLISH"
   },
   "historical_hit_rate": {
     "verified": 16,
@@ -21,13 +21,90 @@
     "rate": 68.8
   },
   "sp500_latest": {
-    "date": "2026-12-08",
-    "close": 7257.08
+    "date": "2026-12-09",
+    "close": 7258.07
   },
   "summary": {
-    "en": "Trump Code Daily Report -- 2026-12-09\nPosts today: 9 | Models triggered: 0\nSignals: CHINA\nConsensus: 0 LONG vs 0 SHORT\nHistorical hit rate: 68.8% (11/16)\nLatest post: I am pleased to inform the loved ones of those killed by Nidal Hasan that, for numerous reasons, and",
-    "zh": "川普密碼每日報告 -- 2026-12-09\n今日推文: 9 篇 | 觸發模型: 0 組\n偵測信號: 中國\n共識方向: 0 組看多 vs 0 組看空\n歷史命中率: 68.8% (11/16)\n最新推文: I am pleased to inform the loved ones of those killed by Nidal Hasan that, for numerous reasons, and",
-    "ja": "トランプ・コード日次レポート -- 2026-12-09\n本日の投稿: 9件 | トリガーモデル: 0組\n検出シグナル: 中国\nコンセンサス: 0組ロング vs 0組ショート\n過去の的中率: 68.8% (11/16)\n最新投稿: I am pleased to inform the loved ones of those killed by Nidal Hasan that, for numerous reasons, and"
+    "en": "Trump Code Daily Report -- 2026-12-10\nPosts today: 8 | Models triggered: 7\nSignals: IRAN\nConsensus: 7 LONG vs 0 SHORT\nHistorical hit rate: 68.8% (11/16)\nLatest post: We're in the process of winning the war with Iran and the Democrats are demanding that we bring home",
+    "zh": "川普密碼每日報告 -- 2026-12-10\n今日推文: 8 篇 | 觸發模型: 7 組\n偵測信號: 伊朗\n共識方向: 7 組看多 vs 0 組看空\n歷史命中率: 68.8% (11/16)\n最新推文: We're in the process of winning the war with Iran and the Democrats are demanding that we bring home",
+    "ja": "トランプ・コード日次レポート -- 2026-12-10\n本日の投稿: 8件 | トリガーモデル: 7組\n検出シグナル: イラン\nコンセンサス: 7組ロング vs 0組ショート\n過去の的中率: 68.8% (11/16)\n最新投稿: We're in the process of winning the war with Iran and the Democrats are demanding that we bring home"
   },
-  "triggered_rules_sample": []
+  "triggered_rules_sample": [
+    {
+      "features": [
+        "excl_heavy",
+        "kw_interest_rate",
+        "kw_tremendous"
+      ],
+      "direction": "LONG",
+      "hold": 2,
+      "train_wr": 100.0,
+      "test_wr": 100.0
+    },
+    {
+      "features": [
+        "kw_economy",
+        "kw_energy",
+        "kw_interest_rate"
+      ],
+      "direction": "LONG",
+      "hold": 2,
+      "train_wr": 100.0,
+      "test_wr": 100.0
+    },
+    {
+      "features": [
+        "kw_economy",
+        "kw_interest_rate",
+        "kw_tremendous"
+      ],
+      "direction": "LONG",
+      "hold": 2,
+      "train_wr": 100.0,
+      "test_wr": 100.0
+    },
+    {
+      "features": [
+        "excl_heavy",
+        "kw_energy",
+        "kw_interest_rate"
+      ],
+      "direction": "LONG",
+      "hold": 2,
+      "train_wr": 100.0,
+      "test_wr": 100.0
+    },
+    {
+      "features": [
+        "kw_energy",
+        "kw_interest_rate",
+        "kw_tremendous"
+      ],
+      "direction": "LONG",
+      "hold": 2,
+      "train_wr": 100.0,
+      "test_wr": 100.0
+    },
+    {
+      "features": [
+        "kw_interest_rate",
+        "volume_falling_3d"
+      ],
+      "direction": "LONG",
+      "hold": 2,
+      "train_wr": 100.0,
+      "test_wr": 100.0
+    },
+    {
+      "features": [
+        "excl_heavy",
+        "kw_interest_rate",
+        "kw_tremendous"
+      ],
+      "direction": "LONG",
+      "hold": 3,
+      "train_wr": 100.0,
+      "test_wr": 100.0
+    }
+  ]
 }

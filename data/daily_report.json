@@ -1,17 +1,15 @@
 {
-  "date": "2026-12-10",
-  "generated_at": "2026-12-10T04:53:59Z",
-  "posts_today": 8,
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T06:57:33Z",
+  "posts_today": 5,
   "latest_post": {
-    "time": "2026-12-09T23:58",
-    "content_preview": "We're in the process of winning the war with Iran and the Democrats are demanding that we bring home"
+    "time": "2026-12-10T19:12",
+    "content_preview": "The Federal Reserve Board just drove down the Stock Market 1500 points, or 2.3 Trillion Dollars. The"
   },
-  "signals_detected": [
-    "IRAN"
-  ],
-  "models_triggered": 7,
+  "signals_detected": [],
+  "models_triggered": 1,
   "direction_summary": {
-    "LONG": 7,
+    "LONG": 1,
     "SHORT": 0,
     "consensus": "BULLISH"
   },
@@ -21,70 +19,15 @@
     "rate": 68.8
   },
   "sp500_latest": {
-    "date": "2026-12-09",
-    "close": 7258.07
+    "date": "2026-12-10",
+    "close": 7046.57
   },
   "summary": {
-    "en": "Trump Code Daily Report -- 2026-12-10\nPosts today: 8 | Models triggered: 7\nSignals: IRAN\nConsensus: 7 LONG vs 0 SHORT\nHistorical hit rate: 68.8% (11/16)\nLatest post: We're in the process of winning the war with Iran and the Democrats are demanding that we bring home",
-    "zh": "川普密碼每日報告 -- 2026-12-10\n今日推文: 8 篇 | 觸發模型: 7 組\n偵測信號: 伊朗\n共識方向: 7 組看多 vs 0 組看空\n歷史命中率: 68.8% (11/16)\n最新推文: We're in the process of winning the war with Iran and the Democrats are demanding that we bring home",
-    "ja": "トランプ・コード日次レポート -- 2026-12-10\n本日の投稿: 8件 | トリガーモデル: 7組\n検出シグナル: イラン\nコンセンサス: 7組ロング vs 0組ショート\n過去の的中率: 68.8% (11/16)\n最新投稿: We're in the process of winning the war with Iran and the Democrats are demanding that we bring home"
+    "en": "Trump Code Daily Report -- 2026-12-11\nPosts today: 5 | Models triggered: 1\nSignals: None\nConsensus: 1 LONG vs 0 SHORT\nHistorical hit rate: 68.8% (11/16)\nLatest post: The Federal Reserve Board just drove down the Stock Market 1500 points, or 2.3 Trillion Dollars. The",
+    "zh": "川普密碼每日報告 -- 2026-12-11\n今日推文: 5 篇 | 觸發模型: 1 組\n偵測信號: 無\n共識方向: 1 組看多 vs 0 組看空\n歷史命中率: 68.8% (11/16)\n最新推文: The Federal Reserve Board just drove down the Stock Market 1500 points, or 2.3 Trillion Dollars. The",
+    "ja": "トランプ・コード日次レポート -- 2026-12-11\n本日の投稿: 5件 | トリガーモデル: 1組\n検出シグナル: なし\nコンセンサス: 1組ロング vs 0組ショート\n過去の的中率: 68.8% (11/16)\n最新投稿: The Federal Reserve Board just drove down the Stock Market 1500 points, or 2.3 Trillion Dollars. The"
   },
   "triggered_rules_sample": [
-    {
-      "features": [
-        "excl_heavy",
-        "kw_interest_rate",
-        "kw_tremendous"
-      ],
-      "direction": "LONG",
-      "hold": 2,
-      "train_wr": 100.0,
-      "test_wr": 100.0
-    },
-    {
-      "features": [
-        "kw_economy",
-        "kw_energy",
-        "kw_interest_rate"
-      ],
-      "direction": "LONG",
-      "hold": 2,
-      "train_wr": 100.0,
-      "test_wr": 100.0
-    },
-    {
-      "features": [
-        "kw_economy",
-        "kw_interest_rate",
-        "kw_tremendous"
-      ],
-      "direction": "LONG",
-      "hold": 2,
-      "train_wr": 100.0,
-      "test_wr": 100.0
-    },
-    {
-      "features": [
-        "excl_heavy",
-        "kw_energy",
-        "kw_interest_rate"
-      ],
-      "direction": "LONG",
-      "hold": 2,
-      "train_wr": 100.0,
-      "test_wr": 100.0
-    },
-    {
-      "features": [
-        "kw_energy",
-        "kw_interest_rate",
-        "kw_tremendous"
-      ],
-      "direction": "LONG",
-      "hold": 2,
-      "train_wr": 100.0,
-      "test_wr": 100.0
-    },
     {
       "features": [
         "kw_interest_rate",
@@ -92,17 +35,6 @@
       ],
       "direction": "LONG",
       "hold": 2,
-      "train_wr": 100.0,
-      "test_wr": 100.0
-    },
-    {
-      "features": [
-        "excl_heavy",
-        "kw_interest_rate",
-        "kw_tremendous"
-      ],
-      "direction": "LONG",
-      "hold": 3,
       "train_wr": 100.0,
       "test_wr": 100.0
     }

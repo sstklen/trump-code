@@ -2612,5 +2612,14 @@
       "IRAN"
     ],
     "consensus": "BULLISH"
+  },
+  {
+    "date": "2026-12-11",
+    "posts": 5,
+    "triggered": 1,
+    "long": 1,
+    "short": 0,
+    "signals": [],
+    "consensus": "BULLISH"
   }
 ]

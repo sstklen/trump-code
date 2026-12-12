@@ -249,5 +249,20 @@
     "status": "VERIFIED",
     "actual_return": -0.367,
     "correct": false
+  },
+  {
+    "signal_date": "2026-12-10",
+    "entry_date": "2026-12-11",
+    "exit_date": "2026-12-11",
+    "direction": "LONG",
+    "hold_days": 2,
+    "rule_id": "R0093",
+    "features": [
+      "kw_interest_rate",
+      "volume_falling_3d"
+    ],
+    "status": "VERIFIED",
+    "actual_return": 0.433,
+    "correct": true
   }
 ]

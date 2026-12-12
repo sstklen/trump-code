@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-11",
-  "generated_at": "2026-12-11T06:57:33Z",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T06:55:55Z",
   "posts_today": 5,
   "latest_post": {
     "time": "2026-12-10T19:12",
@@ -14,18 +14,18 @@
     "consensus": "BULLISH"
   },
   "historical_hit_rate": {
-    "verified": 16,
-    "correct": 11,
-    "rate": 68.8
+    "verified": 17,
+    "correct": 12,
+    "rate": 70.6
   },
   "sp500_latest": {
-    "date": "2026-12-10",
-    "close": 7046.57
+    "date": "2026-12-11",
+    "close": 7066.17
   },
   "summary": {
-    "en": "Trump Code Daily Report -- 2026-12-11\nPosts today: 5 | Models triggered: 1\nSignals: None\nConsensus: 1 LONG vs 0 SHORT\nHistorical hit rate: 68.8% (11/16)\nLatest post: The Federal Reserve Board just drove down the Stock Market 1500 points, or 2.3 Trillion Dollars. The",
-    "zh": "川普密碼每日報告 -- 2026-12-11\n今日推文: 5 篇 | 觸發模型: 1 組\n偵測信號: 無\n共識方向: 1 組看多 vs 0 組看空\n歷史命中率: 68.8% (11/16)\n最新推文: The Federal Reserve Board just drove down the Stock Market 1500 points, or 2.3 Trillion Dollars. The",
-    "ja": "トランプ・コード日次レポート -- 2026-12-11\n本日の投稿: 5件 | トリガーモデル: 1組\n検出シグナル: なし\nコンセンサス: 1組ロング vs 0組ショート\n過去の的中率: 68.8% (11/16)\n最新投稿: The Federal Reserve Board just drove down the Stock Market 1500 points, or 2.3 Trillion Dollars. The"
+    "en": "Trump Code Daily Report -- 2026-12-12\nPosts today: 5 | Models triggered: 1\nSignals: None\nConsensus: 1 LONG vs 0 SHORT\nHistorical hit rate: 70.6% (12/17)\nLatest post: The Federal Reserve Board just drove down the Stock Market 1500 points, or 2.3 Trillion Dollars. The",
+    "zh": "川普密碼每日報告 -- 2026-12-12\n今日推文: 5 篇 | 觸發模型: 1 組\n偵測信號: 無\n共識方向: 1 組看多 vs 0 組看空\n歷史命中率: 70.6% (12/17)\n最新推文: The Federal Reserve Board just drove down the Stock Market 1500 points, or 2.3 Trillion Dollars. The",
+    "ja": "トランプ・コード日次レポート -- 2026-12-12\n本日の投稿: 5件 | トリガーモデル: 1組\n検出シグナル: なし\nコンセンサス: 1組ロング vs 0組ショート\n過去の的中率: 70.6% (12/17)\n最新投稿: The Federal Reserve Board just drove down the Stock Market 1500 points, or 2.3 Trillion Dollars. The"
   },
   "triggered_rules_sample": [
     {

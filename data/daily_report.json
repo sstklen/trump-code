@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-12",
-  "generated_at": "2026-12-12T06:55:55Z",
-  "posts_today": 5,
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T05:30:16Z",
+  "posts_today": 1,
   "latest_post": {
-    "time": "2026-12-10T19:12",
-    "content_preview": "The Federal Reserve Board just drove down the Stock Market 1500 points, or 2.3 Trillion Dollars. The"
+    "time": "2026-12-12T22:31",
+    "content_preview": "Columns being delivered and assembled at what will be the Greatest, Safest, and Most Spectacular Bal"
   },
   "signals_detected": [],
-  "models_triggered": 1,
+  "models_triggered": 0,
   "direction_summary": {
-    "LONG": 1,
+    "LONG": 0,
     "SHORT": 0,
-    "consensus": "BULLISH"
+    "consensus": "NEUTRAL"
   },
   "historical_hit_rate": {
     "verified": 17,
@@ -23,20 +23,9 @@
     "close": 7066.17
   },
   "summary": {
-    "en": "Trump Code Daily Report -- 2026-12-12\nPosts today: 5 | Models triggered: 1\nSignals: None\nConsensus: 1 LONG vs 0 SHORT\nHistorical hit rate: 70.6% (12/17)\nLatest post: The Federal Reserve Board just drove down the Stock Market 1500 points, or 2.3 Trillion Dollars. The",
-    "zh": "川普密碼每日報告 -- 2026-12-12\n今日推文: 5 篇 | 觸發模型: 1 組\n偵測信號: 無\n共識方向: 1 組看多 vs 0 組看空\n歷史命中率: 70.6% (12/17)\n最新推文: The Federal Reserve Board just drove down the Stock Market 1500 points, or 2.3 Trillion Dollars. The",
-    "ja": "トランプ・コード日次レポート -- 2026-12-12\n本日の投稿: 5件 | トリガーモデル: 1組\n検出シグナル: なし\nコンセンサス: 1組ロング vs 0組ショート\n過去の的中率: 70.6% (12/17)\n最新投稿: The Federal Reserve Board just drove down the Stock Market 1500 points, or 2.3 Trillion Dollars. The"
+    "en": "Trump Code Daily Report -- 2026-12-13\nPosts today: 1 | Models triggered: 0\nSignals: None\nConsensus: 0 LONG vs 0 SHORT\nHistorical hit rate: 70.6% (12/17)\nLatest post: Columns being delivered and assembled at what will be the Greatest, Safest, and Most Spectacular Bal",
+    "zh": "川普密碼每日報告 -- 2026-12-13\n今日推文: 1 篇 | 觸發模型: 0 組\n偵測信號: 無\n共識方向: 0 組看多 vs 0 組看空\n歷史命中率: 70.6% (12/17)\n最新推文: Columns being delivered and assembled at what will be the Greatest, Safest, and Most Spectacular Bal",
+    "ja": "トランプ・コード日次レポート -- 2026-12-13\n本日の投稿: 1件 | トリガーモデル: 0組\n検出シグナル: なし\nコンセンサス: 0組ロング vs 0組ショート\n過去の的中率: 70.6% (12/17)\n最新投稿: Columns being delivered and assembled at what will be the Greatest, Safest, and Most Spectacular Bal"
   },
-  "triggered_rules_sample": [
-    {
-      "features": [
-        "kw_interest_rate",
-        "volume_falling_3d"
-      ],
-      "direction": "LONG",
-      "hold": 2,
-      "train_wr": 100.0,
-      "test_wr": 100.0
-    }
-  ]
+  "triggered_rules_sample": []
 }

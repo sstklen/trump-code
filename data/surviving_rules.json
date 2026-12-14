@@ -1,7 +1,7 @@
 {
   "meta": {
     "total_surviving": 600,
-    "last_evolution": "2026-12-13T05:30:19Z",
+    "last_evolution": "2026-12-14T04:49:17Z",
     "evolved_rules_added": 48
   },
   "rules": [
@@ -13227,7 +13227,12 @@
       "parents": [
         "is_friday+kw_dow_2plus",
         "is_friday+kw_corrupt"
-      ]
+      ],
+      "learn_stats": {
+        "correct": 0,
+        "wrong": 0,
+        "streak": 0
+      }
     },
     {
       "features": [

@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-15",
-  "generated_at": "2026-12-15T11:10:30Z",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T06:54:34Z",
   "posts_today": 1,
   "latest_post": {
     "time": "2026-12-14T06:11",
@@ -19,13 +19,13 @@
     "rate": 70.6
   },
   "sp500_latest": {
-    "date": "2026-12-14",
-    "close": 6984.58
+    "date": "2026-12-15",
+    "close": NaN
   },
   "summary": {
-    "en": "Trump Code Daily Report -- 2026-12-15\nPosts today: 1 | Models triggered: 0\nSignals: None\nConsensus: 0 LONG vs 0 SHORT\nHistorical hit rate: 70.6% (12/17)\nLatest post: Columns being delivered and assembled at what will be the Greatest, Safest, and Most Spectacular Bal",
-    "zh": "川普密碼每日報告 -- 2026-12-15\n今日推文: 1 篇 | 觸發模型: 0 組\n偵測信號: 無\n共識方向: 0 組看多 vs 0 組看空\n歷史命中率: 70.6% (12/17)\n最新推文: Columns being delivered and assembled at what will be the Greatest, Safest, and Most Spectacular Bal",
-    "ja": "トランプ・コード日次レポート -- 2026-12-15\n本日の投稿: 1件 | トリガーモデル: 0組\n検出シグナル: なし\nコンセンサス: 0組ロング vs 0組ショート\n過去の的中率: 70.6% (12/17)\n最新投稿: Columns being delivered and assembled at what will be the Greatest, Safest, and Most Spectacular Bal"
+    "en": "Trump Code Daily Report -- 2026-12-16\nPosts today: 1 | Models triggered: 0\nSignals: None\nConsensus: 0 LONG vs 0 SHORT\nHistorical hit rate: 70.6% (12/17)\nLatest post: Columns being delivered and assembled at what will be the Greatest, Safest, and Most Spectacular Bal",
+    "zh": "川普密碼每日報告 -- 2026-12-16\n今日推文: 1 篇 | 觸發模型: 0 組\n偵測信號: 無\n共識方向: 0 組看多 vs 0 組看空\n歷史命中率: 70.6% (12/17)\n最新推文: Columns being delivered and assembled at what will be the Greatest, Safest, and Most Spectacular Bal",
+    "ja": "トランプ・コード日次レポート -- 2026-12-16\n本日の投稿: 1件 | トリガーモデル: 0組\n検出シグナル: なし\nコンセンサス: 0組ロング vs 0組ショート\n過去の的中率: 70.6% (12/17)\n最新投稿: Columns being delivered and assembled at what will be the Greatest, Safest, and Most Spectacular Bal"
   },
   "triggered_rules_sample": []
 }

@@ -1,31 +1,42 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T06:54:34Z",
-  "posts_today": 1,
+  "generated_at": "2026-12-16T22:02:26Z",
+  "posts_today": 5,
   "latest_post": {
-    "time": "2026-12-14T06:11",
-    "content_preview": "Columns being delivered and assembled at what will be the Greatest, Safest, and Most Spectacular Bal"
+    "time": "2026-12-10T19:12",
+    "content_preview": "The Federal Reserve Board just drove down the Stock Market 1500 points, or 2.3 Trillion Dollars. The"
   },
   "signals_detected": [],
-  "models_triggered": 0,
+  "models_triggered": 1,
   "direction_summary": {
-    "LONG": 0,
+    "LONG": 1,
     "SHORT": 0,
-    "consensus": "NEUTRAL"
+    "consensus": "BULLISH"
   },
   "historical_hit_rate": {
-    "verified": 17,
+    "verified": 18,
     "correct": 12,
-    "rate": 70.6
+    "rate": 66.7
   },
   "sp500_latest": {
-    "date": "2026-12-15",
-    "close": NaN
+    "date": "2026-12-16",
+    "close": 6974.08
   },
   "summary": {
-    "en": "Trump Code Daily Report -- 2026-12-16\nPosts today: 1 | Models triggered: 0\nSignals: None\nConsensus: 0 LONG vs 0 SHORT\nHistorical hit rate: 70.6% (12/17)\nLatest post: Columns being delivered and assembled at what will be the Greatest, Safest, and Most Spectacular Bal",
-    "zh": "川普密碼每日報告 -- 2026-12-16\n今日推文: 1 篇 | 觸發模型: 0 組\n偵測信號: 無\n共識方向: 0 組看多 vs 0 組看空\n歷史命中率: 70.6% (12/17)\n最新推文: Columns being delivered and assembled at what will be the Greatest, Safest, and Most Spectacular Bal",
-    "ja": "トランプ・コード日次レポート -- 2026-12-16\n本日の投稿: 1件 | トリガーモデル: 0組\n検出シグナル: なし\nコンセンサス: 0組ロング vs 0組ショート\n過去の的中率: 70.6% (12/17)\n最新投稿: Columns being delivered and assembled at what will be the Greatest, Safest, and Most Spectacular Bal"
+    "en": "Trump Code Daily Report -- 2026-12-16\nPosts today: 5 | Models triggered: 1\nSignals: None\nConsensus: 1 LONG vs 0 SHORT\nHistorical hit rate: 66.7% (12/18)\nLatest post: The Federal Reserve Board just drove down the Stock Market 1500 points, or 2.3 Trillion Dollars. The",
+    "zh": "川普密碼每日報告 -- 2026-12-16\n今日推文: 5 篇 | 觸發模型: 1 組\n偵測信號: 無\n共識方向: 1 組看多 vs 0 組看空\n歷史命中率: 66.7% (12/18)\n最新推文: The Federal Reserve Board just drove down the Stock Market 1500 points, or 2.3 Trillion Dollars. The",
+    "ja": "トランプ・コード日次レポート -- 2026-12-16\n本日の投稿: 5件 | トリガーモデル: 1組\n検出シグナル: なし\nコンセンサス: 1組ロング vs 0組ショート\n過去の的中率: 66.7% (12/18)\n最新投稿: The Federal Reserve Board just drove down the Stock Market 1500 points, or 2.3 Trillion Dollars. The"
   },
-  "triggered_rules_sample": []
+  "triggered_rules_sample": [
+    {
+      "features": [
+        "kw_interest_rate",
+        "volume_falling_3d"
+      ],
+      "direction": "LONG",
+      "hold": 2,
+      "train_wr": 100.0,
+      "test_wr": 100.0
+    }
+  ]
 }

@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-19",
-  "generated_at": "2026-12-19T18:05:44Z",
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T18:09:34Z",
   "posts_today": 5,
   "latest_post": {
     "time": "2026-12-10T19:12",
@@ -14,18 +14,18 @@
     "consensus": "BULLISH"
   },
   "historical_hit_rate": {
-    "verified": 20,
+    "verified": 21,
     "correct": 12,
-    "rate": 60.0
+    "rate": 57.1
   },
   "sp500_latest": {
     "date": "2026-12-18",
     "close": 7301.33
   },
   "summary": {
-    "en": "Trump Code Daily Report -- 2026-12-19\nPosts today: 5 | Models triggered: 1\nSignals: None\nConsensus: 1 LONG vs 0 SHORT\nHistorical hit rate: 60.0% (12/20)\nLatest post: The Federal Reserve Board just drove down the Stock Market 1500 points, or 2.3 Trillion Dollars. The",
-    "zh": "川普密碼每日報告 -- 2026-12-19\n今日推文: 5 篇 | 觸發模型: 1 組\n偵測信號: 無\n共識方向: 1 組看多 vs 0 組看空\n歷史命中率: 60.0% (12/20)\n最新推文: The Federal Reserve Board just drove down the Stock Market 1500 points, or 2.3 Trillion Dollars. The",
-    "ja": "トランプ・コード日次レポート -- 2026-12-19\n本日の投稿: 5件 | トリガーモデル: 1組\n検出シグナル: なし\nコンセンサス: 1組ロング vs 0組ショート\n過去の的中率: 60.0% (12/20)\n最新投稿: The Federal Reserve Board just drove down the Stock Market 1500 points, or 2.3 Trillion Dollars. The"
+    "en": "Trump Code Daily Report -- 2026-12-20\nPosts today: 5 | Models triggered: 1\nSignals: None\nConsensus: 1 LONG vs 0 SHORT\nHistorical hit rate: 57.1% (12/21)\nLatest post: The Federal Reserve Board just drove down the Stock Market 1500 points, or 2.3 Trillion Dollars. The",
+    "zh": "川普密碼每日報告 -- 2026-12-20\n今日推文: 5 篇 | 觸發模型: 1 組\n偵測信號: 無\n共識方向: 1 組看多 vs 0 組看空\n歷史命中率: 57.1% (12/21)\n最新推文: The Federal Reserve Board just drove down the Stock Market 1500 points, or 2.3 Trillion Dollars. The",
+    "ja": "トランプ・コード日次レポート -- 2026-12-20\n本日の投稿: 5件 | トリガーモデル: 1組\n検出シグナル: なし\nコンセンサス: 1組ロング vs 0組ショート\n過去の的中率: 57.1% (12/21)\n最新投稿: The Federal Reserve Board just drove down the Stock Market 1500 points, or 2.3 Trillion Dollars. The"
   },
   "triggered_rules_sample": [
     {

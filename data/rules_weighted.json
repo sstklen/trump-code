@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-19T18:05:46Z",
+    "updated_at": "2026-12-20T18:09:36Z",
     "total_rules": 600,
     "eliminated": 0,
     "rules_with_data": 0
@@ -14226,6 +14226,35 @@
     },
     {
       "features": [
+        "open_energy",
+        "open_thank_you_for_your_attention"
+      ],
+      "direction": "LONG",
+      "hold": 1,
+      "id": "243d965a53f6",
+      "n_cond": 2,
+      "train_trades": 16,
+      "train_win_rate": 87.5,
+      "train_avg": 0.141,
+      "test_trades": 6,
+      "test_win_rate": 100.0,
+      "test_avg": 0.647,
+      "combined_score": 93.8,
+      "origin": "crossover",
+      "born_date": "2026-12-19",
+      "weight": 1.0,
+      "parents": [
+        "excl_heavy+kw_interest_rate",
+        "kw_tariffs+open_thank_you_for_your_attention"
+      ],
+      "learn_stats": {
+        "correct": 0,
+        "wrong": 0,
+        "streak": 0
+      }
+    },
+    {
+      "features": [
         "kw_deal_2plus",
         "kw_wonderful"
       ],
@@ -14860,36 +14889,6 @@
       "parents": [
         "kw_india+kw_never_let_you_down",
         "is_friday+kw_economy"
-      ],
-      "learn_stats": {
-        "correct": 0,
-        "wrong": 0,
-        "streak": 0
-      }
-    },
-    {
-      "features": [
-        "avg_len_long",
-        "kw_energy_2plus",
-        "open_energy"
-      ],
-      "direction": "LONG",
-      "hold": 1,
-      "id": "2f5e3e3f47e7",
-      "n_cond": 3,
-      "train_trades": 7,
-      "train_win_rate": 85.7,
-      "train_avg": 0.465,
-      "test_trades": 3,
-      "test_win_rate": 100.0,
-      "test_avg": 0.699,
-      "combined_score": 92.9,
-      "origin": "crossover",
-      "born_date": "2026-11-20",
-      "weight": 1.0,
-      "parents": [
-        "avg_len_long+kw_energy_2plus",
-        "kw_energy+kw_interest_rate"
       ],
       "learn_stats": {
         "correct": 0,

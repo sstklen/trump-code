@@ -1,15 +1,20 @@
 {
-  "date": "2026-12-21",
-  "generated_at": "2026-12-21T21:58:07Z",
-  "posts_today": 5,
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T20:13:46Z",
+  "posts_today": 3,
   "latest_post": {
-    "time": "2026-12-10T19:12",
-    "content_preview": "The Federal Reserve Board just drove down the Stock Market 1500 points, or 2.3 Trillion Dollars. The"
+    "time": "2026-12-22T17:31",
+    "content_preview": "The New York Times wrote another article trying to disparage my many Victories like Greenland, which"
   },
-  "signals_detected": [],
-  "models_triggered": 1,
+  "signals_detected": [
+    "DEAL",
+    "CHINA",
+    "IRAN",
+    "DEAL_ONLY"
+  ],
+  "models_triggered": 4,
   "direction_summary": {
-    "LONG": 1,
+    "LONG": 4,
     "SHORT": 0,
     "consensus": "BULLISH"
   },
@@ -19,22 +24,54 @@
     "rate": 54.5
   },
   "sp500_latest": {
-    "date": "2026-12-21",
-    "close": 7349.16
+    "date": "2026-12-22",
+    "close": 7301.61
   },
   "summary": {
-    "en": "Trump Code Daily Report -- 2026-12-21\nPosts today: 5 | Models triggered: 1\nSignals: None\nConsensus: 1 LONG vs 0 SHORT\nHistorical hit rate: 54.5% (12/22)\nLatest post: The Federal Reserve Board just drove down the Stock Market 1500 points, or 2.3 Trillion Dollars. The",
-    "zh": "川普密碼每日報告 -- 2026-12-21\n今日推文: 5 篇 | 觸發模型: 1 組\n偵測信號: 無\n共識方向: 1 組看多 vs 0 組看空\n歷史命中率: 54.5% (12/22)\n最新推文: The Federal Reserve Board just drove down the Stock Market 1500 points, or 2.3 Trillion Dollars. The",
-    "ja": "トランプ・コード日次レポート -- 2026-12-21\n本日の投稿: 5件 | トリガーモデル: 1組\n検出シグナル: なし\nコンセンサス: 1組ロング vs 0組ショート\n過去の的中率: 54.5% (12/22)\n最新投稿: The Federal Reserve Board just drove down the Stock Market 1500 points, or 2.3 Trillion Dollars. The"
+    "en": "Trump Code Daily Report -- 2026-12-22\nPosts today: 3 | Models triggered: 4\nSignals: DEAL, CHINA, IRAN, DEAL_ONLY\nConsensus: 4 LONG vs 0 SHORT\nHistorical hit rate: 54.5% (12/22)\nLatest post: The New York Times wrote another article trying to disparage my many Victories like Greenland, which",
+    "zh": "川普密碼每日報告 -- 2026-12-22\n今日推文: 3 篇 | 觸發模型: 4 組\n偵測信號: Deal, 中國, 伊朗, 只有Deal沒有關稅\n共識方向: 4 組看多 vs 0 組看空\n歷史命中率: 54.5% (12/22)\n最新推文: The New York Times wrote another article trying to disparage my many Victories like Greenland, which",
+    "ja": "トランプ・コード日次レポート -- 2026-12-22\n本日の投稿: 3件 | トリガーモデル: 4組\n検出シグナル: ディール, 中国, イラン, Dealのみ（関税無し）\nコンセンサス: 4組ロング vs 0組ショート\n過去の的中率: 54.5% (12/22)\n最新投稿: The New York Times wrote another article trying to disparage my many Victories like Greenland, which"
   },
   "triggered_rules_sample": [
     {
       "features": [
-        "kw_interest_rate",
-        "volume_falling_3d"
+        "kw_deal",
+        "kw_perfect",
+        "kw_thank_you_for_your_attention"
       ],
       "direction": "LONG",
       "hold": 2,
+      "train_wr": 100.0,
+      "test_wr": 100.0
+    },
+    {
+      "features": [
+        "kw_deal",
+        "kw_perfect"
+      ],
+      "direction": "LONG",
+      "hold": 2,
+      "train_wr": 100.0,
+      "test_wr": 100.0
+    },
+    {
+      "features": [
+        "kw_deal",
+        "kw_perfect"
+      ],
+      "direction": "LONG",
+      "hold": 3,
+      "train_wr": 100.0,
+      "test_wr": 100.0
+    },
+    {
+      "features": [
+        "kw_deal",
+        "kw_perfect",
+        "kw_thank_you_for_your_attention"
+      ],
+      "direction": "LONG",
+      "hold": 3,
       "train_wr": 100.0,
       "test_wr": 100.0
     }

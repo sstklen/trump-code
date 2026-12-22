@@ -1,7 +1,10 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-22",
   "signals": [
-    "IRAN"
+    "DEAL",
+    "CHINA",
+    "IRAN",
+    "DEAL_ONLY"
   ],
   "opportunities": [],
   "total_scanned": 0

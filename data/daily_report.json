@@ -1,22 +1,20 @@
 {
-  "date": "2026-12-22",
-  "generated_at": "2026-12-22T20:13:46Z",
-  "posts_today": 3,
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T19:47:54Z",
+  "posts_today": 9,
   "latest_post": {
-    "time": "2026-12-22T17:31",
-    "content_preview": "The New York Times wrote another article trying to disparage my many Victories like Greenland, which"
+    "time": "2026-12-23T14:24",
+    "content_preview": "Clint Eastwood was fantastic! The Good, the Bad, and the Ugly was one of my All Time favorite movies"
   },
   "signals_detected": [
     "DEAL",
-    "CHINA",
-    "IRAN",
     "DEAL_ONLY"
   ],
-  "models_triggered": 4,
+  "models_triggered": 0,
   "direction_summary": {
-    "LONG": 4,
+    "LONG": 0,
     "SHORT": 0,
-    "consensus": "BULLISH"
+    "consensus": "NEUTRAL"
   },
   "historical_hit_rate": {
     "verified": 22,
@@ -24,56 +22,13 @@
     "rate": 54.5
   },
   "sp500_latest": {
-    "date": "2026-12-22",
-    "close": 7301.61
+    "date": "2026-12-23",
+    "close": 7359.3
   },
   "summary": {
-    "en": "Trump Code Daily Report -- 2026-12-22\nPosts today: 3 | Models triggered: 4\nSignals: DEAL, CHINA, IRAN, DEAL_ONLY\nConsensus: 4 LONG vs 0 SHORT\nHistorical hit rate: 54.5% (12/22)\nLatest post: The New York Times wrote another article trying to disparage my many Victories like Greenland, which",
-    "zh": "川普密碼每日報告 -- 2026-12-22\n今日推文: 3 篇 | 觸發模型: 4 組\n偵測信號: Deal, 中國, 伊朗, 只有Deal沒有關稅\n共識方向: 4 組看多 vs 0 組看空\n歷史命中率: 54.5% (12/22)\n最新推文: The New York Times wrote another article trying to disparage my many Victories like Greenland, which",
-    "ja": "トランプ・コード日次レポート -- 2026-12-22\n本日の投稿: 3件 | トリガーモデル: 4組\n検出シグナル: ディール, 中国, イラン, Dealのみ（関税無し）\nコンセンサス: 4組ロング vs 0組ショート\n過去の的中率: 54.5% (12/22)\n最新投稿: The New York Times wrote another article trying to disparage my many Victories like Greenland, which"
+    "en": "Trump Code Daily Report -- 2026-12-23\nPosts today: 9 | Models triggered: 0\nSignals: DEAL, DEAL_ONLY\nConsensus: 0 LONG vs 0 SHORT\nHistorical hit rate: 54.5% (12/22)\nLatest post: Clint Eastwood was fantastic! The Good, the Bad, and the Ugly was one of my All Time favorite movies",
+    "zh": "川普密碼每日報告 -- 2026-12-23\n今日推文: 9 篇 | 觸發模型: 0 組\n偵測信號: Deal, 只有Deal沒有關稅\n共識方向: 0 組看多 vs 0 組看空\n歷史命中率: 54.5% (12/22)\n最新推文: Clint Eastwood was fantastic! The Good, the Bad, and the Ugly was one of my All Time favorite movies",
+    "ja": "トランプ・コード日次レポート -- 2026-12-23\n本日の投稿: 9件 | トリガーモデル: 0組\n検出シグナル: ディール, Dealのみ（関税無し）\nコンセンサス: 0組ロング vs 0組ショート\n過去の的中率: 54.5% (12/22)\n最新投稿: Clint Eastwood was fantastic! The Good, the Bad, and the Ugly was one of my All Time favorite movies"
   },
-  "triggered_rules_sample": [
-    {
-      "features": [
-        "kw_deal",
-        "kw_perfect",
-        "kw_thank_you_for_your_attention"
-      ],
-      "direction": "LONG",
-      "hold": 2,
-      "train_wr": 100.0,
-      "test_wr": 100.0
-    },
-    {
-      "features": [
-        "kw_deal",
-        "kw_perfect"
-      ],
-      "direction": "LONG",
-      "hold": 2,
-      "train_wr": 100.0,
-      "test_wr": 100.0
-    },
-    {
-      "features": [
-        "kw_deal",
-        "kw_perfect"
-      ],
-      "direction": "LONG",
-      "hold": 3,
-      "train_wr": 100.0,
-      "test_wr": 100.0
-    },
-    {
-      "features": [
-        "kw_deal",
-        "kw_perfect",
-        "kw_thank_you_for_your_attention"
-      ],
-      "direction": "LONG",
-      "hold": 3,
-      "train_wr": 100.0,
-      "test_wr": 100.0
-    }
-  ]
+  "triggered_rules_sample": []
 }

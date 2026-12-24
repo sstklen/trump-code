@@ -1,7 +1,8 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "signals": [
     "DEAL",
+    "CHINA",
     "DEAL_ONLY"
   ],
   "opportunities": [],

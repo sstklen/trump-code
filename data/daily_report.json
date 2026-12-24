@@ -1,13 +1,14 @@
 {
-  "date": "2026-12-23",
-  "generated_at": "2026-12-23T19:47:54Z",
-  "posts_today": 9,
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T19:47:17Z",
+  "posts_today": 13,
   "latest_post": {
-    "time": "2026-12-23T14:24",
-    "content_preview": "Clint Eastwood was fantastic! The Good, the Bad, and the Ugly was one of my All Time favorite movies"
+    "time": "2026-12-23T23:48",
+    "content_preview": "Thank you for buying Boeing — A Great American Company! President DONALD J. TRUMP"
   },
   "signals_detected": [
     "DEAL",
+    "CHINA",
     "DEAL_ONLY"
   ],
   "models_triggered": 0,
@@ -22,13 +23,13 @@
     "rate": 54.5
   },
   "sp500_latest": {
-    "date": "2026-12-23",
-    "close": 7359.3
+    "date": "2026-12-24",
+    "close": 7430.93
   },
   "summary": {
-    "en": "Trump Code Daily Report -- 2026-12-23\nPosts today: 9 | Models triggered: 0\nSignals: DEAL, DEAL_ONLY\nConsensus: 0 LONG vs 0 SHORT\nHistorical hit rate: 54.5% (12/22)\nLatest post: Clint Eastwood was fantastic! The Good, the Bad, and the Ugly was one of my All Time favorite movies",
-    "zh": "川普密碼每日報告 -- 2026-12-23\n今日推文: 9 篇 | 觸發模型: 0 組\n偵測信號: Deal, 只有Deal沒有關稅\n共識方向: 0 組看多 vs 0 組看空\n歷史命中率: 54.5% (12/22)\n最新推文: Clint Eastwood was fantastic! The Good, the Bad, and the Ugly was one of my All Time favorite movies",
-    "ja": "トランプ・コード日次レポート -- 2026-12-23\n本日の投稿: 9件 | トリガーモデル: 0組\n検出シグナル: ディール, Dealのみ（関税無し）\nコンセンサス: 0組ロング vs 0組ショート\n過去の的中率: 54.5% (12/22)\n最新投稿: Clint Eastwood was fantastic! The Good, the Bad, and the Ugly was one of my All Time favorite movies"
+    "en": "Trump Code Daily Report -- 2026-12-24\nPosts today: 13 | Models triggered: 0\nSignals: DEAL, CHINA, DEAL_ONLY\nConsensus: 0 LONG vs 0 SHORT\nHistorical hit rate: 54.5% (12/22)\nLatest post: Thank you for buying Boeing — A Great American Company! President DONALD J. TRUMP",
+    "zh": "川普密碼每日報告 -- 2026-12-24\n今日推文: 13 篇 | 觸發模型: 0 組\n偵測信號: Deal, 中國, 只有Deal沒有關稅\n共識方向: 0 組看多 vs 0 組看空\n歷史命中率: 54.5% (12/22)\n最新推文: Thank you for buying Boeing — A Great American Company! President DONALD J. TRUMP",
+    "ja": "トランプ・コード日次レポート -- 2026-12-24\n本日の投稿: 13件 | トリガーモデル: 0組\n検出シグナル: ディール, 中国, Dealのみ（関税無し）\nコンセンサス: 0組ロング vs 0組ショート\n過去の的中率: 54.5% (12/22)\n最新投稿: Thank you for buying Boeing — A Great American Company! President DONALD J. TRUMP"
   },
   "triggered_rules_sample": []
 }

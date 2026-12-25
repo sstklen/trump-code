@@ -1,7 +1,7 @@
 {
   "meta": {
     "total_surviving": 600,
-    "last_evolution": "2026-12-24T19:47:22Z",
+    "last_evolution": "2026-12-25T19:34:16Z",
     "evolved_rules_added": 48
   },
   "rules": [
@@ -13285,7 +13285,12 @@
       "parents": [
         "kw_interest_rate+open_dow",
         "kw_dow_2plus+kw_energy"
-      ]
+      ],
+      "learn_stats": {
+        "correct": 0,
+        "wrong": 0,
+        "streak": 0
+      }
     },
     {
       "features": [

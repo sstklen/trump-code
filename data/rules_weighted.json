@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-24T19:47:22Z",
+    "updated_at": "2026-12-25T19:34:15Z",
     "total_rules": 600,
     "eliminated": 0,
     "rules_with_data": 0
@@ -13264,6 +13264,37 @@
     },
     {
       "features": [
+        "open_dow",
+        "kw_interest_rate",
+        "kw_dow_2plus",
+        "kw_energy"
+      ],
+      "direction": "LONG",
+      "hold": 3,
+      "id": "e2bf5f861299",
+      "n_cond": 4,
+      "train_trades": 5,
+      "train_win_rate": 100.0,
+      "train_avg": 1.902,
+      "test_trades": 3,
+      "test_win_rate": 100.0,
+      "test_avg": 1.148,
+      "combined_score": 100.0,
+      "origin": "crossover",
+      "born_date": "2026-12-24",
+      "weight": 1.0,
+      "parents": [
+        "kw_interest_rate+open_dow",
+        "kw_dow_2plus+kw_energy"
+      ],
+      "learn_stats": {
+        "correct": 0,
+        "wrong": 0,
+        "streak": 0
+      }
+    },
+    {
+      "features": [
         "open_ukraine",
         "kw_maga"
       ],
@@ -14860,33 +14891,6 @@
       "born_date": "2026-10-18",
       "weight": 1.0,
       "parent": "both_tariff_and_deal+excl_heavy+volume_falling_3d",
-      "learn_stats": {
-        "correct": 0,
-        "wrong": 0,
-        "streak": 0
-      }
-    },
-    {
-      "features": [
-        "kw_trade",
-        "kw_deal",
-        "volume_falling_3d"
-      ],
-      "direction": "LONG",
-      "hold": 2,
-      "id": "2d1d22d7c682",
-      "n_cond": 3,
-      "train_trades": 7,
-      "train_win_rate": 85.7,
-      "train_avg": 1.007,
-      "test_trades": 5,
-      "test_win_rate": 100.0,
-      "test_avg": 0.985,
-      "combined_score": 92.9,
-      "origin": "mutation_replace",
-      "born_date": "2026-10-24",
-      "weight": 1.0,
-      "parent": "kw_deal+kw_inflation+volume_falling_3d",
       "learn_stats": {
         "correct": 0,
         "wrong": 0,

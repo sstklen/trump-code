@@ -1,15 +1,14 @@
 {
-  "date": "2026-12-24",
-  "generated_at": "2026-12-24T19:47:17Z",
-  "posts_today": 13,
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T19:34:12Z",
+  "posts_today": 5,
   "latest_post": {
-    "time": "2026-12-23T23:48",
-    "content_preview": "Thank you for buying Boeing — A Great American Company! President DONALD J. TRUMP"
+    "time": "2026-12-25T17:09",
+    "content_preview": "Fed's Warsh may not be able to avoid the Cook case much longer: https://www.cnbc.com/2026/12/13/lisa"
   },
   "signals_detected": [
-    "DEAL",
-    "CHINA",
-    "DEAL_ONLY"
+    "TARIFF",
+    "TARIFF_ONLY"
   ],
   "models_triggered": 0,
   "direction_summary": {
@@ -27,9 +26,9 @@
     "close": 7430.93
   },
   "summary": {
-    "en": "Trump Code Daily Report -- 2026-12-24\nPosts today: 13 | Models triggered: 0\nSignals: DEAL, CHINA, DEAL_ONLY\nConsensus: 0 LONG vs 0 SHORT\nHistorical hit rate: 54.5% (12/22)\nLatest post: Thank you for buying Boeing — A Great American Company! President DONALD J. TRUMP",
-    "zh": "川普密碼每日報告 -- 2026-12-24\n今日推文: 13 篇 | 觸發模型: 0 組\n偵測信號: Deal, 中國, 只有Deal沒有關稅\n共識方向: 0 組看多 vs 0 組看空\n歷史命中率: 54.5% (12/22)\n最新推文: Thank you for buying Boeing — A Great American Company! President DONALD J. TRUMP",
-    "ja": "トランプ・コード日次レポート -- 2026-12-24\n本日の投稿: 13件 | トリガーモデル: 0組\n検出シグナル: ディール, 中国, Dealのみ（関税無し）\nコンセンサス: 0組ロング vs 0組ショート\n過去の的中率: 54.5% (12/22)\n最新投稿: Thank you for buying Boeing — A Great American Company! President DONALD J. TRUMP"
+    "en": "Trump Code Daily Report -- 2026-12-25\nPosts today: 5 | Models triggered: 0\nSignals: TARIFF, TARIFF_ONLY\nConsensus: 0 LONG vs 0 SHORT\nHistorical hit rate: 54.5% (12/22)\nLatest post: Fed's Warsh may not be able to avoid the Cook case much longer: https://www.cnbc.com/2026/12/13/lisa",
+    "zh": "川普密碼每日報告 -- 2026-12-25\n今日推文: 5 篇 | 觸發模型: 0 組\n偵測信號: 關稅, 只有關稅沒有Deal\n共識方向: 0 組看多 vs 0 組看空\n歷史命中率: 54.5% (12/22)\n最新推文: Fed's Warsh may not be able to avoid the Cook case much longer: https://www.cnbc.com/2026/12/13/lisa",
+    "ja": "トランプ・コード日次レポート -- 2026-12-25\n本日の投稿: 5件 | トリガーモデル: 0組\n検出シグナル: 関税, 関税のみ（Deal無し）\nコンセンサス: 0組ロング vs 0組ショート\n過去の的中率: 54.5% (12/22)\n最新投稿: Fed's Warsh may not be able to avoid the Cook case much longer: https://www.cnbc.com/2026/12/13/lisa"
   },
   "triggered_rules_sample": []
 }

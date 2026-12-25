@@ -1,9 +1,8 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "signals": [
-    "DEAL",
-    "CHINA",
-    "DEAL_ONLY"
+    "TARIFF",
+    "TARIFF_ONLY"
   ],
   "opportunities": [],
   "total_scanned": 0

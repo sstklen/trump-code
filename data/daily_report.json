@@ -1,15 +1,12 @@
 {
-  "date": "2026-12-25",
-  "generated_at": "2026-12-25T19:34:12Z",
-  "posts_today": 5,
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T18:39:10Z",
+  "posts_today": 1,
   "latest_post": {
-    "time": "2026-12-25T17:09",
-    "content_preview": "Fed's Warsh may not be able to avoid the Cook case much longer: https://www.cnbc.com/2026/12/13/lisa"
+    "time": "2026-12-26T01:53",
+    "content_preview": "New Yorkers cannot settle for a subway that's dirty, unsafe and frightening — not to mention expensi"
   },
-  "signals_detected": [
-    "TARIFF",
-    "TARIFF_ONLY"
-  ],
+  "signals_detected": [],
   "models_triggered": 0,
   "direction_summary": {
     "LONG": 0,
@@ -26,9 +23,9 @@
     "close": 7430.93
   },
   "summary": {
-    "en": "Trump Code Daily Report -- 2026-12-25\nPosts today: 5 | Models triggered: 0\nSignals: TARIFF, TARIFF_ONLY\nConsensus: 0 LONG vs 0 SHORT\nHistorical hit rate: 54.5% (12/22)\nLatest post: Fed's Warsh may not be able to avoid the Cook case much longer: https://www.cnbc.com/2026/12/13/lisa",
-    "zh": "川普密碼每日報告 -- 2026-12-25\n今日推文: 5 篇 | 觸發模型: 0 組\n偵測信號: 關稅, 只有關稅沒有Deal\n共識方向: 0 組看多 vs 0 組看空\n歷史命中率: 54.5% (12/22)\n最新推文: Fed's Warsh may not be able to avoid the Cook case much longer: https://www.cnbc.com/2026/12/13/lisa",
-    "ja": "トランプ・コード日次レポート -- 2026-12-25\n本日の投稿: 5件 | トリガーモデル: 0組\n検出シグナル: 関税, 関税のみ（Deal無し）\nコンセンサス: 0組ロング vs 0組ショート\n過去の的中率: 54.5% (12/22)\n最新投稿: Fed's Warsh may not be able to avoid the Cook case much longer: https://www.cnbc.com/2026/12/13/lisa"
+    "en": "Trump Code Daily Report -- 2026-12-26\nPosts today: 1 | Models triggered: 0\nSignals: None\nConsensus: 0 LONG vs 0 SHORT\nHistorical hit rate: 54.5% (12/22)\nLatest post: New Yorkers cannot settle for a subway that's dirty, unsafe and frightening — not to mention expensi",
+    "zh": "川普密碼每日報告 -- 2026-12-26\n今日推文: 1 篇 | 觸發模型: 0 組\n偵測信號: 無\n共識方向: 0 組看多 vs 0 組看空\n歷史命中率: 54.5% (12/22)\n最新推文: New Yorkers cannot settle for a subway that's dirty, unsafe and frightening — not to mention expensi",
+    "ja": "トランプ・コード日次レポート -- 2026-12-26\n本日の投稿: 1件 | トリガーモデル: 0組\n検出シグナル: なし\nコンセンサス: 0組ロング vs 0組ショート\n過去の的中率: 54.5% (12/22)\n最新投稿: New Yorkers cannot settle for a subway that's dirty, unsafe and frightening — not to mention expensi"
   },
   "triggered_rules_sample": []
 }
